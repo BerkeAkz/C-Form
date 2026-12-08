@@ -1,0 +1,11 @@
+C:\Users\BERKE\Desktop\C#Form\Veri_tabani_Ders\Veri_tabani_Ders\bin\Debug\Veri_tabani_Ders.exe.config
+C:\Users\BERKE\Desktop\C#Form\Veri_tabani_Ders\Veri_tabani_Ders\bin\Debug\Veri_tabani_Ders.exe
+C:\Users\BERKE\Desktop\C#Form\Veri_tabani_Ders\Veri_tabani_Ders\bin\Debug\Veri_tabani_Ders.pdb
+C:\Users\BERKE\Desktop\C#Form\Veri_tabani_Ders\Veri_tabani_Ders\obj\Debug\Veri_tabani_Ders.csproj.AssemblyReference.cache
+C:\Users\BERKE\Desktop\C#Form\Veri_tabani_Ders\Veri_tabani_Ders\obj\Debug\Veri_tabani_Ders.Form1.resources
+C:\Users\BERKE\Desktop\C#Form\Veri_tabani_Ders\Veri_tabani_Ders\obj\Debug\Veri_tabani_Ders.Properties.Resources.resources
+C:\Users\BERKE\Desktop\C#Form\Veri_tabani_Ders\Veri_tabani_Ders\obj\Debug\Veri_tabani_Ders.csproj.GenerateResource.cache
+C:\Users\BERKE\Desktop\C#Form\Veri_tabani_Ders\Veri_tabani_Ders\obj\Debug\Veri_tabani_Ders.csproj.CoreCompileInputs.cache
+C:\Users\BERKE\Desktop\C#Form\Veri_tabani_Ders\Veri_tabani_Ders\obj\Debug\Veri_tabani_Ders.exe
+C:\Users\BERKE\Desktop\C#Form\Veri_tabani_Ders\Veri_tabani_Ders\obj\Debug\Veri_tabani_Ders.pdb
+C:\Users\BERKE\Desktop\C#Form\Veri_tabani_Ders\Veri_tabani_Ders\obj\Debug\Veri_tabani_Ders.exe.config
