@@ -119,6 +119,7 @@
             this.sil_button3.TabIndex = 8;
             this.sil_button3.Text = "Sil";
             this.sil_button3.UseVisualStyleBackColor = true;
+            this.sil_button3.Click += new System.EventHandler(this.sil_button3_Click);
             // 
             // guncelle_button4
             // 
@@ -128,6 +129,7 @@
             this.guncelle_button4.TabIndex = 9;
             this.guncelle_button4.Text = "güncelle";
             this.guncelle_button4.UseVisualStyleBackColor = true;
+            this.guncelle_button4.Click += new System.EventHandler(this.guncelle_button4_Click);
             // 
             // ara_button5
             // 
